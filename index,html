@@ -1,0 +1,239 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>LiPi Apps</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            LiPi Apps
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#apps">Apps</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero -->
+<section class="py-5 text-center bg-light">
+    <div class="container py-5">
+
+        <p class="text-primary fw-bold">
+            MOBILE APPS & WEB DEVELOPMENT
+        </p>
+
+        <h1 class="display-4 fw-bold">
+            We Build Apps & Web Solutions
+        </h1>
+
+        <p class="lead mt-3">
+            Simple, useful and reliable digital products.
+        </p>
+
+        <a href="#apps" class="btn btn-primary btn-lg mt-3">
+            Explore Our Apps
+        </a>
+
+    </div>
+</section>
+
+
+<!-- Services -->
+<section id="services" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Our Services
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h4>Web Development</h4>
+                        <p>
+                            Custom web applications and websites.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h4>Mobile Apps</h4>
+                        <p>
+                            Modern Android applications built with Flutter.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h4>APIs & Backend</h4>
+                        <p>
+                            Secure APIs and backend solutions for applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Apps -->
+<section id="apps" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Our Apps
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+
+                        <h4>WiFi Rummy</h4>
+
+                        <p>
+                            Play Rummy with friends on the same WiFi.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View App
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+
+                        <h4>WD Viewer</h4>
+
+                        <p>
+                            Manage and view your exported chats.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View App
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+
+                        <h4>Rummy Points</h4>
+
+                        <p>
+                            Easily track your Rummy scores.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View App
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+    <div class="container text-center">
+
+        <h2>Let's Build Something Together</h2>
+
+        <p class="mt-3">
+            Have a project in mind or a question?
+        </p>
+
+        <a href="mailto:support@lipiapps.in"
+           class="btn btn-dark">
+            Contact Us
+        </a>
+
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+
+        <p class="mb-1">
+            © 2026 LiPi Apps. All rights reserved.
+        </p>
+
+        <a href="privacy.html" class="text-white me-3">
+            Privacy
+        </a>
+
+        <a href="terms.html" class="text-white">
+            Terms
+        </a>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
+```
